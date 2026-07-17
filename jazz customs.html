@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JazCustoms | Premium Car Modification Dealership</title>
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+body{
+    background:#f5f5f5;
+    color:#333;
+}
+/* Navigation */
+nav{
+    background:#111;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 8%;
+    position:sticky;
+    top:0;
+}
+.logo{
+    font-size:30px;
+    font-weight:bold;
+    color:beige;
+}
+nav ul{
+    list-style:none;
+    display:flex;
+}
+nav ul li{
+    margin-left:25px;
+}
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    transition:0.3s;
+}
+nav ul li a:hover{
+    color:#e50c49;
+}
+/* Hero */
+.hero{
+    height:90vh;
+    background:url("https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1600&q=80") center/cover;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+.hero-content{
+    background:rgba(0,0,0,.65);
+    color:white;
+    padding:40px;
+    border-radius:10px;
+}
+.hero h1{
+    font-size:55px;
+    margin-bottom:20px;
+}
+.hero p{
+    font-size:20px;
+    margin-bottom:25px;
+}
+.btn{
+    display:inline-block;
+    padding:15px 35px;
+    background:rgb(234, 197, 110);
+    color:rgb(254, 246, 246);
+    text-decoration:none;
+    border-radius:5px;
+    font-size:18px;
+}
+.btn:hover{
+    background:#fa101f;
+}
+/* Section */
+section{
+    padding:70px 8%;
+}
+.section-title{
+    text-align:center;
+    font-size:38px;
+    margin-bottom:40px;
+}
+/* Services */
+.services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+.card{
+    background:white;
+    padding:25px;
+    text-align:center;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+    transition:.3s;
+}
+.card:hover{
+    transform:translateY(-8px);
+}
+.card h3{
+    color:#ff3c00;
+    margin:15px 0;
+}
+/* Products */
+.products{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(270px,1fr));
+    gap:25px;
+}
+.product{
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 5px 12px rgba(0,0,0,.15);
+}
+.product img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+.product-content{
+    padding:20px;
+}
+.product h3{
+    color:#ff3c00;
+}
+/* Why */
+.why{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+.why div{
+    background:white;
+    padding:25px;
+    border-left:5px solid #ff3c00;
+    box-shadow:0 5px 12px rgba(0,0,0,.15);
+}
+/* Contact */
+.contact{
+    background:#111;
+    color:white;
+    text-align:center;
+}
+.contact p{
+    margin:10px;
+}
+footer{
+    background:black;
+    color:white;
+    text-align:center;
+    padding:18px;
+}
+</style>
+</head>
+<body>
+<nav>
+<div class="logo">JazCustoms</div>
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#products">Products</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+<section class="hero">
+<div class="hero-content">
+<h1>Premium Car Customization</h1>
+<p>Transform Your Ride Into A Masterpiece</p>
+<a href="#services" class="btn">Explore Services</a>
+</div>
+</section>
+<section id="services">
+<h2 class="section-title">Our Services</h2>
+<div class="services">
+<div class="card">
+<h3> Car Spoilers</h3>
+<p>Sporty spoilers designed for enhanced looks and improved aerodynamics.</p>
+</div>
+<div class="card">
+<h3> Alloy Wheels</h3>
+<p>Premium alloy wheels from top brands available in multiple sizes.</p>
+</div>
+<div class="card">
+<h3> PPF Installation</h3>
+<p>Protect your car's paint with high-quality Paint Protection Film.</p>
+</div>
+<div class="card">
+<h3> Ceramic Coating</h3>
+<p>Long-lasting shine and superior protection against scratches and UV rays.</p>
+</div>
+<div class="card">
+<h3> Audio Upgrade</h3>
+<p>Powerful speakers, subwoofers, amplifiers, Android stereos and DSP tuning.</p>
+</div>
+<div class="card">
+<h3> LED Lighting</h3>
+<p>Fog lamps, projector headlights, ambient lighting and DRLs.</p>
+</div>
+
+<div class="card">
+<h3> Vinyl Wrapping</h3>
+<p>Gloss, Matte, Satin and Carbon Fiber wraps for a fresh new look.</p>
+</div>
+
+<div class="card">
+<h3>Body Kits</h3>
+<p>Custom body kits, diffusers and bumper upgrades for aggressive styling.</p>
+</div>
+</div>
+</section>
+
+<section id="products">
+<h2 class="section-title">Featured Products</h2>
+<div class="products">
+<div class="product">
+<img src="./alloys.jpg">
+<div class="product-content">
+<h3> Alloy Wheels</h3><br>
+<p>Starts from $1499+tax</p>
+</div>
+</div>
+
+<div class="product">
+<img src="./alloys1.jpg">
+<div class="product-content">
+<h3>Forged Premium Alloys</h3><br>
+<p>Starts from $4999+tax</p>
+</div>
+</div>
+
+<div class="product">
+<img src="./audio.jpg">
+<div class="product-content">
+<h3>Premium Audio Setup</h3><br>
+<p>Starts from $999+tax</p>
+</div>
+</div>
+
+<div class="product">
+<img src="./led.jpg">
+<div class="product-content">
+<h3>Headlight Upgrade</h3><br>
+<p>Starts from $2999+tax</p>
+</div>
+</div>
+
+<div class="product">
+<img src="./coating.jpg">
+<div class="product-content">
+<h3>Premium Ceramic Coating</h3><br>
+<p>Starts from $4999+tax</p>
+</div>
+</div>
+
+<div class="product">
+<img src="./ppf.jpg">
+<div class="product-content">
+<h3>Paint Protection Films</h3><br>
+<p>Starts from $899+tax</p>
+</div>
+</div>
+
+<div class="product">
+<img src="./spoilers.jpg">
+<div class="product-content">
+<h3>Spoilers For Sedans</h3><br>
+<p>Starts from $799+tax</p>
+</div>
+</div>
+
+<div class="product">
+<img src="./wax.jpg">
+<div class="product-content">
+<h3>Premium Wax & Polish</h3><br>
+<p>Starts from $399+tax</p>
+</div>
+</div>
+</div>
+
+</section>
+<section>
+<h2 class="section-title">Why Choose JazCustoms?</h2>
+<div class="why">
+<div>
+<h3>✔ Certified Professionals</h3><br><br>
+<p>Experienced technicians with years of expertise.</p>
+</div>
+<div>
+<h3>✔ Premium Brands</h3><br><br>
+<p>We use only trusted and genuine automotive accessories.</p>
+</div>
+<div>
+<h3>✔ Affordable Pricing</h3><br><br>
+<p>Best value for premium quality modifications.</p>
+</div>
+<div>
+<h3>✔ Customer Satisfaction</h3><br><br>
+<p>Thousands of happy customers and customized vehicles.</p>
+</div>
+</div>
+</section>
+<section class="contact" id="contact">
+<h2>Contact Us</h2>
+<p>📍 JazCustoms Car Modification Studio</p>
+<p>📞 +91 98883-26668</p>
+<p>✉ info@jazcustoms.com</p>
+<p>Open: Monday - Saturday | 9:00 AM - 7:00 PM</p>
+</section>
+<footer>
+<p>© 2026 JazCustoms.by Jashnnn | Premium Car Modification Dealership</p>
+</footer>
+</body>
+</html>
